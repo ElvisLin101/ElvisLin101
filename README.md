@@ -9,7 +9,7 @@ Go Backend Developer · Distributed Systems · AI Infrastructure
 - 🎓 Software Engineering undergraduate at Donghua University
 - 💼 目前在哔哩哔哩进行 Go 后端实习
 - 🔭 持续完善 [AI-Meeting](https://github.com/ElvisLin101/ai-meeting)
-- 🌱 学习 Go Runtime、MySQL、Redis 与分布式系统
+- 🌱 持续学习 Go 后端开发
 - 📫 [2478829768@qq.com](mailto:2478829768@qq.com)
 
 ## Tech Stack
