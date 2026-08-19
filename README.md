@@ -1,13 +1,14 @@
 # Hi, I'm Elvis Lin 👋
 
-Go Backend Developer · Distributed Systems · AI Infrastructure
+Go Backend Developer Intern @ bilibili · Distributed Systems · AI Infrastructure
 
-东华大学软件工程本科在读（2028 届）。关注高并发后端、分布式一致性、缓存治理与 AI 长会话，具备广告投放、权益下发及 AI 应用后端实践经验。
+目前在哔哩哔哩大会员业务担任 Go 后端开发实习生。东华大学软件工程本科在读（2028 届），关注高并发后端、分布式一致性、缓存治理与 AI 长会话。
 
 ## About Me
 
 - 🎓 Software Engineering undergraduate at Donghua University
-- 💼 Go 后端开发，参与过广告投放、会员权益与 AI 应用核心链路建设
+- 💼 **目前在职：哔哩哔哩大会员业务 Go 后端开发实习生**
+- 🚀 参与广告投放、会员权益与 AI 应用核心链路建设
 - 🔭 目前持续完善 [AI-Meeting](https://github.com/ElvisLin101/ai-meeting)
 - 🌱 深入学习 Go Runtime、MySQL、Redis 与分布式系统
 - 📫 [2478829768@qq.com](mailto:2478829768@qq.com)
